@@ -4,7 +4,7 @@ description: "Menambah kolom level pada tabel users, membuat login tanpa pendaft
 date: 2026-11-17
 series: laravel-simtikum
 pertemuan: 10
-draft: true
+draft: false
 comments: true
 tags: [laravel, perkuliahan, autentikasi, middleware]
 ---
